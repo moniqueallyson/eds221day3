@@ -9,7 +9,7 @@ format:
   html:
     theme: "cosmos"
     other-links:
-      - text: MEDS EDS 221 Day 2
+      - text: MEDS EDS 221 Day 3
         href: https://eds-221-programming-m26.github.io/course-materials/day3.html
 execute:
   message: false
