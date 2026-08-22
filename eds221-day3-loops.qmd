@@ -6,6 +6,7 @@ author:
 date: "Augustt 12, 2026"
 format:
   html:
+    theme: "pulse"
     toc: true
 execute:
   message: false
@@ -14,7 +15,7 @@ execute:
 
 [click here for github link](https://github.com/moniqueallyson/eds221day3) 
 
-# Looping _iterates_ through a sequence
+## Looping _iterates_ through a sequence
 ```{r}
 corals <- c("Porites", "Pocillopora", "Acropora")
 for (c in corals){
@@ -28,7 +29,7 @@ for (i in 1:length(corals)){
 }
 ```
 
-# Let's do the fibonacci loop
+## Let's do the fibonacci loop
 
 ```{r}
 fibonacci <- integer(6)
@@ -39,7 +40,7 @@ for (i in 3:length(fibonacci)) {
 fibonacci
 ```
 
-# Nested loops iterates over multiple sequences
+## Nested loops iterates over multiple sequences
 ```{r}
 small_reef <- matrix(1:9, nrow = 3, ncol= 3)
 small_reef
