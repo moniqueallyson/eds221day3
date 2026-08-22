@@ -7,7 +7,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Monique Hernandez">
-<meta name="dcterms.date" content="2026-08-18">
 
 <title>Coral Reef: Rows and Columns</title>
 <style>
@@ -73,7 +72,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="eds221-day3-rows-columns_files/libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="eds221-day3-rows-columns_files/libs/bootstrap/bootstrap.min.js"></script>
 <link href="eds221-day3-rows-columns_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="eds221-day3-rows-columns_files/libs/bootstrap/bootstrap-138a6193a3bd40baf1e627da441a4734.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="eds221-day3-rows-columns_files/libs/bootstrap/bootstrap-2bbce3ffada4819d272647e5b3bc4c66.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 
 
 </head>
@@ -88,12 +87,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#recall-how-to-roll-2d6" id="toc-recall-how-to-roll-2d6" class="nav-link active" data-scroll-target="#recall-how-to-roll-2d6">Recall how to roll 2d6</a></li>
   <li><a href="#what-do-we-do-with-that-roll" id="toc-what-do-we-do-with-that-roll" class="nav-link" data-scroll-target="#what-do-we-do-with-that-roll">What do we do with that roll?</a></li>
-  <li><a href="#if-its-less-than-or-equal-to-3-the-coral-dies" id="toc-if-its-less-than-or-equal-to-3-the-coral-dies" class="nav-link" data-scroll-target="#if-its-less-than-or-equal-to-3-the-coral-dies">If it’s less than or equal to 3, the coral dies</a></li>
-  <li><a href="#if-its-greater-than-or-equal-to-6-the-coral-grows" id="toc-if-its-greater-than-or-equal-to-6-the-coral-grows" class="nav-link" data-scroll-target="#if-its-greater-than-or-equal-to-6-the-coral-grows">If it’s greater than or equal to 6, the coral grows</a></li>
-  <li><a href="#otherwise-it-just-survives" id="toc-otherwise-it-just-survives" class="nav-link" data-scroll-target="#otherwise-it-just-survives">Otherwise, it just survives</a></li>
   <li><a href="#this-whole-thing-is-one-expression-and-can-run-as-one-code" id="toc-this-whole-thing-is-one-expression-and-can-run-as-one-code" class="nav-link" data-scroll-target="#this-whole-thing-is-one-expression-and-can-run-as-one-code">This whole thing is one expression and can run as one code</a></li>
-  <li><a href="#you-dont-have-to-use-if-else-if-and-else-all-together-if-is-not-optional-and-the-rest-are" id="toc-you-dont-have-to-use-if-else-if-and-else-all-together-if-is-not-optional-and-the-rest-are" class="nav-link" data-scroll-target="#you-dont-have-to-use-if-else-if-and-else-all-together-if-is-not-optional-and-the-rest-are">You don’t have to use if, else if, and else all together (“if” is not optional and the rest are)</a></li>
-  <li><a href="#lets-look-at-a-coral-that-grows-on-the-edge" id="toc-lets-look-at-a-coral-that-grows-on-the-edge" class="nav-link" data-scroll-target="#lets-look-at-a-coral-that-grows-on-the-edge">Let’s look at a coral that grows on the edge</a></li>
   <li><a href="#from-this-morning" id="toc-from-this-morning" class="nav-link" data-scroll-target="#from-this-morning">From this morning</a></li>
   <li><a href="#what-wed-like-to-do" id="toc-what-wed-like-to-do" class="nav-link" data-scroll-target="#what-wed-like-to-do">What we’d like to do</a></li>
   <li><a href="#lets-check-if-were-in-bounds" id="toc-lets-check-if-were-in-bounds" class="nav-link" data-scroll-target="#lets-check-if-were-in-bounds">Let’s check if we’re in bounds</a></li>
@@ -129,7 +123,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">August 18, 2026</p>
+      <p class="date">Invalid Date</p>
     </div>
   </div>
   
@@ -142,23 +136,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <p><a href="https://github.com/moniqueallyson/eds221day3">click here for github link</a></p>
-<section id="recall-how-to-roll-2d6" class="level1">
-<h1>Recall how to roll 2d6</h1>
+<section id="recall-how-to-roll-2d6" class="level2">
+<h2 class="anchored" data-anchor-id="recall-how-to-roll-2d6">Recall how to roll 2d6</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>roll2d6 <span class="ot">&lt;-</span> <span class="fu">sum</span>(<span class="fu">sample</span>((<span class="dv">1</span><span class="sc">:</span><span class="dv">6</span>), <span class="at">size =</span> <span class="dv">2</span>, <span class="at">replace =</span> <span class="cn">TRUE</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="what-do-we-do-with-that-roll" class="level1">
-<h1>What do we do with that roll?</h1>
-</section>
-<section id="if-its-less-than-or-equal-to-3-the-coral-dies" class="level1">
-<h1>If it’s less than or equal to 3, the coral dies</h1>
-</section>
-<section id="if-its-greater-than-or-equal-to-6-the-coral-grows" class="level1">
-<h1>If it’s greater than or equal to 6, the coral grows</h1>
-</section>
-<section id="otherwise-it-just-survives" class="level1">
-<h1>Otherwise, it just survives</h1>
+<section id="what-do-we-do-with-that-roll" class="level2">
+<h2 class="anchored" data-anchor-id="what-do-we-do-with-that-roll">What do we do with that roll?</h2>
+<p>If it’s less than or equal to 3, the coral dies. If it’s greater than or equal to 6, the coral grows. Otherwise, it just survives</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (roll2d6 <span class="sc">&lt;=</span> <span class="dv">3</span> ) {</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  coral_fate <span class="ot">&lt;-</span> <span class="st">"death"</span></span>
@@ -169,17 +155,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="this-whole-thing-is-one-expression-and-can-run-as-one-code" class="level1">
-<h1>This whole thing is one expression and can run as one code</h1>
+<section id="this-whole-thing-is-one-expression-and-can-run-as-one-code" class="level2">
+<h2 class="anchored" data-anchor-id="this-whole-thing-is-one-expression-and-can-run-as-one-code">This whole thing is one expression and can run as one code</h2>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>You don’t have to use if, else if, and else all together (“if” is not optional and the rest are). Let’s look at a coral that grows on the edge</p>
+</div>
+</div>
 </section>
-<section id="you-dont-have-to-use-if-else-if-and-else-all-together-if-is-not-optional-and-the-rest-are" class="level1">
-<h1>You don’t have to use if, else if, and else all together (“if” is not optional and the rest are)</h1>
-</section>
-<section id="lets-look-at-a-coral-that-grows-on-the-edge" class="level1">
-<h1>Let’s look at a coral that grows on the edge</h1>
-</section>
-<section id="from-this-morning" class="level1">
-<h1>From this morning</h1>
+<section id="from-this-morning" class="level2">
+<h2 class="anchored" data-anchor-id="from-this-morning">From this morning</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>reef <span class="ot">&lt;-</span> <span class="fu">matrix</span> (<span class="dv">0</span>, <span class="at">nrow =</span> <span class="dv">5</span>, <span class="at">ncol =</span> <span class="dv">5</span>)</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>coral_row <span class="ot">&lt;-</span> <span class="dv">1</span></span>
@@ -195,29 +188,41 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>growth_col <span class="ot">&lt;-</span> coral_col <span class="ot">&lt;-</span> coral_col <span class="sc">+</span> growth_col_offset[growth_roll]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="what-wed-like-to-do" class="level1">
-<h1>What we’d like to do</h1>
+<section id="what-wed-like-to-do" class="level2">
+<h2 class="anchored" data-anchor-id="what-wed-like-to-do">What we’d like to do</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>reef[growth_row, growth_col] <span class="ot">&lt;-</span> <span class="dv">1</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="lets-check-if-were-in-bounds" class="level1">
-<h1>Let’s check if we’re in bounds</h1>
+<section id="lets-check-if-were-in-bounds" class="level2">
+<h2 class="anchored" data-anchor-id="lets-check-if-were-in-bounds">Let’s check if we’re in bounds</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>in_bounds <span class="ot">&lt;-</span> growth_row <span class="sc">&gt;=</span> <span class="dv">1</span> <span class="sc">&amp;&amp;</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  growth_row <span class="sc">&lt;=</span> <span class="dv">5</span> <span class="sc">&amp;&amp;</span></span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  growth_col <span class="sc">&gt;=</span> <span class="dv">1</span> <span class="sc">&amp;&amp;</span></span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  growth_col <span class="sc">&lt;=</span> <span class="dv">5</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>#use an if statement to update the reef ONLY IF we’re in bounds</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Use an if statement to update the reef <em>ONLY IF</em> we’re in bounds</p>
+</div>
+</div>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (in_bounds) {</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>reef[growth_row, growth_col] <span class="ot">&lt;-</span> <span class="dv">1</span> <span class="co"># some code here</span></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>} </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="now-lets-grow-properly" class="level1">
-<h1>Now let’s grow properly</h1>
+<section id="now-lets-grow-properly" class="level2">
+<h2 class="anchored" data-anchor-id="now-lets-grow-properly">Now let’s grow properly</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>coral_row <span class="ot">&lt;-</span> <span class="dv">3</span></span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>coral_col <span class="ot">&lt;-</span> <span class="dv">3</span></span>

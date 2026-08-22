@@ -6,6 +6,7 @@ author:
 date: "Augustt 12x, 2026"
 format:
   html:
+    theme: "pulse"
     toc: true
 execute:
   message: false
@@ -14,7 +15,7 @@ execute:
 
 [click here for github link](https://github.com/moniqueallyson/eds221day3) 
 
-# Recall how to roll 2d6
+## Recall how to roll 2d6
 ```{r}
 roll2d6 <- sum(sample((1:6), size = 2, replace = TRUE))
 ```
@@ -35,7 +36,10 @@ if (roll2d6 <= 3 ) {
 ```
 
 ## This whole thing is one expression and can run as one code
+
+:::{.callout-important}
 You don't have to use if, else if, and else all together ("if" is not optional and the rest are). Let's look at a coral that grows on the edge
+:::
 
 ## From this morning
 
@@ -54,13 +58,13 @@ growth_row <- coral_row + growth_row_offset[growth_roll]
 growth_col <- coral_col <- coral_col + growth_col_offset[growth_roll]
 ```
 
-# What we'd like to do
+## What we'd like to do
 ```{r}
 reef[growth_row, growth_col] <- 1
 ```
 
 
-# Let's check if we're in bounds
+## Let's check if we're in bounds
 ```{r}
 in_bounds <- growth_row >= 1 &&
   growth_row <= 5 &&
@@ -68,14 +72,17 @@ in_bounds <- growth_row >= 1 &&
   growth_col <= 5
 ```
 
-# Use an if statement to update the reef ONLY IF we're in bounds
+::: {.callout-tip}
+Use an if statement to update the reef *ONLY IF* we're in bounds
+:::
+
 ```{r}
 if (in_bounds) {
 reef[growth_row, growth_col] <- 1 # some code here
 } 
 ```
 
-# Now let's grow properly
+## Now let's grow properly
 ```{r}
 coral_row <- 3
 coral_col <- 3
