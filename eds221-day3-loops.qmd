@@ -3,7 +3,7 @@ title: "Looping"
 author: 
     name: "Monique Hernandez"
     affiliation: University of California, Santa Barbara
-date: "Augustt 18, 2026"
+date: "Augustt 12, 2026"
 format:
   html:
     toc: true
