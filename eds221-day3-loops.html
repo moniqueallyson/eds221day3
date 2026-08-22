@@ -88,11 +88,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#looping-iterates-through-a-sequence" id="toc-looping-iterates-through-a-sequence" class="nav-link active" data-scroll-target="#looping-iterates-through-a-sequence">Looping <em>iterates</em> through a sequence</a></li>
   <li><a href="#lets-do-the-fibonacci-loop" id="toc-lets-do-the-fibonacci-loop" class="nav-link" data-scroll-target="#lets-do-the-fibonacci-loop">Let’s do the fibonacci loop</a></li>
-  <li><a href="#nested-loops-iterates-over-multiple-sequences" id="toc-nested-loops-iterates-over-multiple-sequences" class="nav-link" data-scroll-target="#nested-loops-iterates-over-multiple-sequences">Nested loops iterates over multiple sequences</a>
+  <li><a href="#nested-loops-iterates-over-multiple-sequences" id="toc-nested-loops-iterates-over-multiple-sequences" class="nav-link" data-scroll-target="#nested-loops-iterates-over-multiple-sequences">Nested loops iterates over multiple sequences</a></li>
+  <li><a href="#change-the-next-two-lines-only-such-that-the-output-is-1-9" id="toc-change-the-next-two-lines-only-such-that-the-output-is-1-9" class="nav-link" data-scroll-target="#change-the-next-two-lines-only-such-that-the-output-is-1-9">Change the next two lines only such that the output is 1-9</a>
   <ul class="collapse">
-  <li><a href="#change-the-next-two-lines-only-such-that-the-output-is-1-9" id="toc-change-the-next-two-lines-only-such-that-the-output-is-1-9" class="nav-link" data-scroll-target="#change-the-next-two-lines-only-such-that-the-output-is-1-9">Change the next two lines only such that the output is 1-9</a></li>
-  <li><a href="#outer-loop-faster-inner-loop-slower-outer-loop-is-fixed-until-inner-loop" id="toc-outer-loop-faster-inner-loop-slower-outer-loop-is-fixed-until-inner-loop" class="nav-link" data-scroll-target="#outer-loop-faster-inner-loop-slower-outer-loop-is-fixed-until-inner-loop">Outer loop faster, inner loop slower; outer loop is fixed until inner loop</a></li>
+  <li><a href="#rather-than-147258369" id="toc-rather-than-147258369" class="nav-link" data-scroll-target="#rather-than-147258369">rather than 1,4,7,2,5,8,3,6,9</a></li>
   </ul></li>
+  <li><a href="#outer-loop-faster-inner-loop-slower-outer-loop-is-fixed-until-inner-loop" id="toc-outer-loop-faster-inner-loop-slower-outer-loop-is-fixed-until-inner-loop" class="nav-link" data-scroll-target="#outer-loop-faster-inner-loop-slower-outer-loop-is-fixed-until-inner-loop">Outer loop faster, inner loop slower; outer loop is fixed until inner loop</a></li>
   </ul>
 </nav>
 </div>
@@ -137,8 +138,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <p><a href="https://github.com/moniqueallyson/eds221day3">click here for github link</a></p>
-<section id="looping-iterates-through-a-sequence" class="level1">
-<h1>Looping <em>iterates</em> through a sequence</h1>
+<section id="looping-iterates-through-a-sequence" class="level2">
+<h2 class="anchored" data-anchor-id="looping-iterates-through-a-sequence">Looping <em>iterates</em> through a sequence</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>corals <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Porites"</span>, <span class="st">"Pocillopora"</span>, <span class="st">"Acropora"</span>)</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (c <span class="cf">in</span> corals){</span>
@@ -161,8 +162,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </section>
-<section id="lets-do-the-fibonacci-loop" class="level1">
-<h1>Let’s do the fibonacci loop</h1>
+<section id="lets-do-the-fibonacci-loop" class="level2">
+<h2 class="anchored" data-anchor-id="lets-do-the-fibonacci-loop">Let’s do the fibonacci loop</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>fibonacci <span class="ot">&lt;-</span> <span class="fu">integer</span>(<span class="dv">6</span>)</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>fibonacci[<span class="dv">1</span><span class="sc">:</span><span class="dv">2</span>] <span class="ot">&lt;-</span> <span class="dv">1</span></span>
@@ -175,8 +176,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </section>
-<section id="nested-loops-iterates-over-multiple-sequences" class="level1">
-<h1>Nested loops iterates over multiple sequences</h1>
+<section id="nested-loops-iterates-over-multiple-sequences" class="level2">
+<h2 class="anchored" data-anchor-id="nested-loops-iterates-over-multiple-sequences">Nested loops iterates over multiple sequences</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>small_reef <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">9</span>, <span class="at">nrow =</span> <span class="dv">3</span>, <span class="at">ncol=</span> <span class="dv">3</span>)</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>small_reef</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -213,9 +214,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 [1] 9</code></pre>
 </div>
 </div>
+</section>
 <section id="change-the-next-two-lines-only-such-that-the-output-is-1-9" class="level2">
 <h2 class="anchored" data-anchor-id="change-the-next-two-lines-only-such-that-the-output-is-1-9">Change the next two lines only such that the output is 1-9</h2>
-<p>rather than 1,4,7,2,5,8,3,6,9</p>
+<section id="rather-than-147258369" class="level3">
+<h3 class="anchored" data-anchor-id="rather-than-147258369">rather than 1,4,7,2,5,8,3,6,9</h3>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (c <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">3</span>) {</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> (r <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">3</span>) {</span>
@@ -244,6 +247,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 [1] 9</code></pre>
 </div>
 </div>
+</section>
 </section>
 <section id="outer-loop-faster-inner-loop-slower-outer-loop-is-fixed-until-inner-loop" class="level2">
 <h2 class="anchored" data-anchor-id="outer-loop-faster-inner-loop-slower-outer-loop-is-fixed-until-inner-loop">Outer loop faster, inner loop slower; outer loop is fixed until inner loop</h2>
@@ -289,7 +293,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 [1] "4,4"</code></pre>
 </div>
 </div>
-</section>
 </section>
 
 </main>
